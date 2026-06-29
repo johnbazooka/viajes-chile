@@ -1,0 +1,65 @@
+/* Paleta extraída de la maqueta oficial:
+   --dark: #011e24 (navbar, fondo general, footer)
+   --info: #0dcaf0 (acentos, íconos, botones, cards) */
+
+:root {
+    --dark: #011e24;
+    --info: #0dcaf0;
+}
+
+/* Reset y fuente del documento. */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+    background-color: var(--dark);
+    color: #ffffff;
+}
+
+/* Piso el scroll-behavior: smooth del reboot de Bootstrap (:root) que compite con el smooth scroll de jQuery, causando doble animación. */
+:root {
+    scroll-behavior: auto;
+}
+
+/* Color de fondo de la navbar en hexadecimal (teal oscuro). */
+.navbar {
+    background-color: var(--dark);
+}
+
+/* Íconos de la sección Quiénes Somos: barra rectangular cyan con ícono blanco centrado. */
+.icono-barra {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0;
+    text-align: center;
+    background-color: var(--info);
+    color: #ffffff;
+}
+
+/* Cards con fondo info (cyan) y texto blanco. */
+.card {
+    background-color: var(--info);
+    border: none;
+}
+
+/* Imágenes de cards con altura uniforme usando object-fit. */
+.card-img-top {
+    height: 10rem;
+    object-fit: cover;
+}
+
+/* Color de fondo del footer en hexadecimal (teal oscuro). */
+footer {
+    background-color: var(--dark);
+}
+
+/* Links de redes sociales en blanco, sin subrayado. */
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Aumentar el tamaño de los íconos del footer. */
+footer i {
+    font-size: 1.5rem;
+}
